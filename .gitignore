@@ -1,0 +1,8 @@
+# INTELLIJ IDEA
+.idea/*
+!.idea/copyright
+!.idea/scopes
+*.iml
+
+# AGENTS
+.claude/skills/**/references/*.jsonl

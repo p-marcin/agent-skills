@@ -1,0 +1,3 @@
+.claude/agents/** filter=git-crypt diff=git-crypt
+.claude/skills/orchestrate*/** filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
